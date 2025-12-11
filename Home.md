@@ -1,5 +1,7 @@
 Welcome to the SDP Team 43 wiki!
 
+[[images/uconn wifi measuring.png]]
+
 1. <a href="#what">What is this project?</a>
 2. <a href="#important">Why is WiFi monitoring important?</a>
 3. <a href="#challenge">Why is Wifi monitoring challenging?</a>
