@@ -1,1 +1,0 @@
-Background on the AWARE/Lite framework and how we're utilizing it.
