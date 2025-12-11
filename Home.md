@@ -1,6 +1,6 @@
 Welcome to the SDP Team 43 wiki!
 
-[[images/uconn wifi measuring.png]]
+[[images/uconn wifi measuring.png | height = 100px]]
 
 1. <a href="#what">What is this project?</a>
 2. <a href="#important">Why is WiFi monitoring important?</a>
